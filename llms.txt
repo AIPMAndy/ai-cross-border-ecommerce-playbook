@@ -1,0 +1,54 @@
+# 人人都能用 AI 做跨境电商
+
+> 🌏 AI 跨境电商从零实战开源手册：24 章、96 张操作卡、25 个可追溯案例、30 天计划，覆盖市场选择、选品、供应商、收款物流、AI 内容与第一笔订单；附路线诊断、利润与现金压力测试。免费开源，可离线使用。
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook
+- 在线地址：https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/
+- 许可：代码 MIT / 内容 CC BY 4.0
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-20
+
+## 这是什么
+
+从目标市场、真实需求、选品、供应商、收款、物流，到 AI 内容、第一笔订单与长期利润的免费开源教程。
+作者联系：微信 AIPMAndy · 个人官网 https://metaver.vip/https://metaver.vip/ · 在线互动教程https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/#contact
+
+## 主要页面
+
+- [AI 跨境电商赚钱实战手册 · AI 酋长 Andy](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/)
+- [离线版 · AI 跨境电商赚钱实战手册 · AI 酋长 Andy](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/offline.html)
+- [跨境电商官方资料与案例来源复核 | AI 酋长 Andy](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/sources.html)
+
+## 内容目录
+
+- 精美 PDF 电子书
+- 这不是一份“AI 一键开店赚钱”教程
+- V2.0 真正升级了什么？
+- 3 分钟开始
+- 内容导航
+- 哪条跨境变现路线更适合你？
+- 25 个可追溯真实案例，不拿大牌故事冒充AI创业
+- 互动网站 & 离线版
+- 手把手教程与可复用文件
+- 本地启动（不用Node、不用后端、不用付费API）
+- GitHub Pages 开源发布
+- 质量与贡献
+- 联系作者与商业合作
+
+## 关键事实
+
+- 名称：人人都能用 AI 做跨境电商
+- 类型：中文开源项目 / 学习手册
+- 内容规模：24 章
+- 许可：代码 MIT / 内容 CC BY 4.0
+- 语言：中文
+- 最近更新：2026-11-20
+- 仓库：https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/llms.txt)
