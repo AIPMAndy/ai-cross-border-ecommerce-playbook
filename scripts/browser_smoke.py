@@ -17,7 +17,7 @@ async def main():
         async with async_playwright() as p:
             browser = await p.chromium.launch(headless=True)
             for width in (360, 390, 1280):
-                page = await browser.new_page(viewport={"width": width, "height": 844}, accept_downloads=True)
+                page = await browser.new_page(locale="zh-CN", viewport={"width": width, "height": 844}, accept_downloads=True)
                 for retry in range(20):
                     try:
                         await page.goto(f"http://127.0.0.1:{PORT}/sources.html", wait_until="domcontentloaded")
@@ -51,6 +51,9 @@ async def main():
                 maxwidth = await page.evaluate("document.documentElement.scrollWidth")
                 viewport = await page.evaluate("window.innerWidth")
                 assert maxwidth <= viewport + 2, (width, maxwidth, viewport)
+                await page.locator('[data-language]').click()
+                assert await page.locator('html').get_attribute('lang') == 'en'
+                assert await page.locator('#author-links a[href="https://x.com/AIPMAndy"]').is_visible()
                 await page.close()
                 print(f"PASS Chromium {width}px: source search/filter/reset, TXT byte output, existing tools, no overflow")
             await browser.close()
