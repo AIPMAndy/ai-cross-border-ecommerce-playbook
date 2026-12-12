@@ -442,6 +442,82 @@ body button.browse-catalog:hover{background:#174ac2;color:#fff}
   #author-links .deck-urls{display:flex;justify-content:center;gap:0 15px;flex-wrap:wrap}
   #author-links .deck-urls a{min-height:44px}
 }
+/* A local exercise next to the existing public example. */
+.deck .deck-intro .wk-jump{display:flex;justify-content:flex-start;width:fit-content;max-width:100%;min-height:44px;margin-top:6px;color:var(--action);font:700 15px/1.45 var(--sans);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;gap:9px}
+.deck .wk-jump svg{width:17px;height:17px}
+#worksheet{--paper:#fff;--rule:color-mix(in srgb,var(--carbon) 22%,transparent);background:var(--ground);color:var(--carbon);border-block-start:1px solid var(--rule);font:500 16px/1.6 var(--sans);padding:clamp(28px,4vw,64px) var(--padding) 20px;overflow-wrap:anywhere;letter-spacing:0;text-align:left}
+#worksheet *{box-sizing:border-box;min-width:0}
+#worksheet :is(h2,h3,p,ol,li,label,button,select,input,textarea,summary,a){margin:0;font:inherit;letter-spacing:inherit;color:inherit;text-align:start;max-width:none}
+#worksheet :is(.wk-grid,.wk-consult){display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,94px);align-items:start}
+#worksheet :is(.wk-grid,#wk-service){max-width:1176px;margin:auto}
+#worksheet .wk-kicker,#worksheet .wk-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font:650 13px/1.5 var(--mono);color:var(--action)}
+#worksheet #wk-choice{font:650 14px/1.4 var(--sans);text-align:end;color:var(--sub)}
+#worksheet h2{font:730 clamp(28px,2.55vw,40px)/1.24 var(--sans);letter-spacing:-.036em;text-wrap:balance;margin:14px 0 10px}
+#worksheet h3{font:700 24px/1.3 var(--sans);letter-spacing:-.02em}
+#worksheet p{color:var(--sub);line-height:1.6}
+#worksheet #wk-received{margin-top:12px;border-left:3px solid var(--action);padding-left:12px;color:var(--carbon)}
+#worksheet .wk-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0 18px}
+#worksheet label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:15px;font-weight:650}
+#worksheet :is(input,textarea,select){display:block;box-shadow:none;border:1px solid color-mix(in srgb,var(--carbon) 53%,var(--paper));border-radius:8px;background:var(--paper);padding:11px 12px;width:100%;min-height:48px;line-height:1.5;font-size:16px;font-weight:500;color-scheme:light}
+#worksheet :is(input,textarea)::placeholder{color:var(--sub);opacity:1}
+#worksheet :is(textarea,select){resize:vertical;margin:7px 0 16px}
+#worksheet .wk-error:not(:empty){color:#a02d25;font-size:15px;font-weight:650;margin:10px 0 16px}
+#worksheet :is(button,a,summary){cursor:pointer;min-height:44px;padding:0;border:0;background:none;box-shadow:none;text-decoration:none;display:inline-flex;align-items:center;font:650 15px/1.4 var(--sans);border-radius:5px}
+#worksheet .wk-controls{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px}
+#worksheet .wk-primary{border-radius:var(--dr);background:var(--action);color:var(--onaction);padding:12px 18px;justify-content:center;min-height:48px}
+#worksheet .wk-primary:hover{box-shadow:inset 0 0 0 2px var(--carbon)}
+#worksheet :is(button:not(.wk-primary),a){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;color:var(--action)}
+#worksheet :is(button:not(.wk-primary),a):hover{text-decoration-thickness:2px}
+#worksheet :focus-visible{outline:3px solid var(--action)!important;outline-offset:3px;box-shadow:0 0 0 3px var(--ground)}
+#worksheet .wk-small{font-size:14px;margin-top:8px;line-height:1.55}
+#worksheet .wk-slip{background:var(--paper);padding:clamp(21px,2.4vw,36px);border-radius:var(--dr);border:1px solid var(--rule);border-radius:3px;border-top:4px solid var(--action);box-shadow:0 12px 24px #142c5010}
+#worksheet .wk-top{padding-bottom:13px;border-bottom:1px solid var(--rule)}
+#worksheet #wk-output{margin:20px 0;scroll-margin-block:20px;padding-inline:4px}
+#worksheet #wk-head{font-size:clamp(28px,3vw,45px);color:var(--action);font-variant-numeric:tabular-nums;line-height:1.22}
+#worksheet #wk-basis{margin:9px 0 14px;font-size:15px;white-space:pre-line}
+#worksheet ol{list-style:decimal-leading-zero;padding-left:36px}
+#worksheet li{padding:4px 0 4px 4px;line-height:1.55}
+#worksheet li::marker{font:650 13px var(--mono);color:var(--action)}
+#worksheet .wk-tools{border-top:1px solid var(--rule);padding-top:8px}
+#worksheet #wk-feedback:not(:empty){color:var(--action);font-weight:600}
+#worksheet #wk-feedback:empty{margin:0}
+#worksheet #wk-service{margin-top:30px;border:0;border-top:1px solid var(--rule);border-radius:0;background:transparent;padding:0;box-shadow:none}
+#worksheet summary{width:100%;display:flex;justify-content:space-between;gap:18px;min-height:64px;font-size:16px;font-weight:650;padding:10px 3px;list-style:none}
+#worksheet summary::-webkit-details-marker{display:none}
+#worksheet summary:after{content:none}
+#worksheet .wk-plus{display:grid;place-items:center;font:500 26px/1 var(--mono);color:var(--action)}
+#worksheet .wk-plus::before{content:"+"}
+#worksheet [open] .wk-plus::before{content:"−"}
+#worksheet .wk-consult{padding:12px 0 30px}
+#worksheet .wk-consult p{margin-top:10px}
+#worksheet #wk-offer{margin:7px 0 0}
+#worksheet #wk-preview{margin-top:20px}
+@media(max-width:860px){
+ #worksheet :is(.wk-grid,.wk-consult){grid-template-columns:minmax(0,1fr);gap:24px}
+ #worksheet :is(.wk-grid,#wk-service){max-width:600px}
+ #worksheet #wk-service{margin-top:24px}
+ #worksheet .wk-consult{gap:15px}
+}
+@media(max-width:540px){
+ #worksheet .wk-fields{grid-template-columns:minmax(0,1fr);gap:11px;margin:14px 0}
+ #worksheet .wk-controls{gap:4px 16px}
+ #worksheet .wk-slip{padding:18px}
+ #worksheet .wk-small{font-size:14px}
+ #worksheet .wk-tools button{font-size:14px}
+ #worksheet .wk-primary{padding-inline:14px}
+ #worksheet .wk-kicker,#worksheet .wk-top{font-size:12px}
+ #worksheet ol{padding-left:34px}
+ .deck .deck-intro .wk-jump{font-size:14px}
+}
+@media print{#worksheet :is(#wk-service,.wk-tools,.wk-controls){display:none}}
+@media(max-width:640px){#author-links .deck-urls{max-width:315px}}
+@media(max-width:360px){
+ #worksheet .wk-tools{justify-content:flex-start;gap:0 16px}
+ #worksheet .wk-slip{padding-inline:15px}
+}
+@media(prefers-reduced-motion:reduce){#worksheet *{transition:none!important}}
+
+#worksheet .wk-fields label:last-child{grid-column:1/-1}
 </style>
 
 </head><body id="top">
@@ -461,7 +537,7 @@ body button.browse-catalog:hover{background:#174ac2;color:#fff}
 <div class="xb-brief">
 <div class="deck-kicker"><span class="lang-cn" lang="zh-CN">跨境电商 · 单笔试算</span><span class="lang-en" lang="en">Cross-border · Unit economics</span></div>
 <h1><span class="lang-cn" lang="zh-CN">运费再涨一点，<br>这单还赚吗？</span><span class="lang-en" lang="en">How much can<br>shipping eat up?</span></h1>
-<p class="deck-intro"><span class="lang-cn" lang="zh-CN">拖动运费，看一笔订单还能留下多少钱。再核对收款、备货和退货的成本。</span><span class="lang-en" lang="en">Move the shipping slider to see what’s left per sale. Then check payments, stock and returns.</span></p>
+<p class="deck-intro"><span class="lang-cn" lang="zh-CN">拖动运费，看一笔订单还能留下多少钱。再核对收款、备货和退货的成本。</span><span class="lang-en" lang="en">Move the shipping slider to see what’s left per sale. Then check payments, stock and returns.</span><a class="wk-jump" href="#worksheet"><span class="lang-cn" lang="zh-CN">复核我的运费上限</span><span class="lang-en" lang="en">Check my shipping limit</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v13m-6-6 6 6 6-6"/></svg></a></p>
 <div class="deck-actions"><a href="#advisor" class="deck-cta"><span class="lang-cn" lang="zh-CN">选择出海路线</span><span class="lang-en" lang="en">Find my route</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><button type="button" class="deck-share" data-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 10a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2"/></svg><span class="lang-cn" lang="zh-CN">分享试算</span><span class="lang-en" lang="en">Share example</span></button></div>
 <svg class="xb-box" viewBox="0 0 470 226" aria-hidden="true">
     <defs><linearGradient id="xbside" x2="1" y2="1"><stop stop-color="#2554cb"/><stop offset="1" stop-color="#172f87"/></linearGradient></defs>
@@ -492,6 +568,63 @@ body button.browse-catalog:hover{background:#174ac2;color:#fff}
  <div class="xb-end"><a href="#calculator" class="deck-text"><span class="lang-cn" lang="zh-CN">填写完整成本</span><span class="lang-en" lang="en">Enter all costs</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><i></i></div>
 </div>
 </div></div>
+<div id="worksheet" role="region" tabindex="-1" aria-labelledby="wk-title">
+ <div class="wk-grid">
+  <div class="wk-left">
+   <div class="wk-kicker"><span>USD / ORDER</span><span id="wk-choice"></span></div>
+   <h2 id="wk-title"><span class="lang-cn" lang="zh-CN">一单最多承担多少运费？</span><span class="lang-en" lang="en">How much shipping can one order cover?</span></h2>
+   <p id="wk-desc"><span class="lang-cn" lang="zh-CN">按美元填同一订单的金额。运费和上面的示例滑杆分开计算。</span><span class="lang-en" lang="en">Use USD for one order. These figures stay separate from the example slider.</span></p>
+   <p id="wk-received" hidden></p>
+   <form id="wk-form" novalidate autocomplete="off" aria-labelledby="wk-title">
+    <div class="wk-fields"><label for="wk-field-0"><span id="wk-label-0"><span class="lang-cn" lang="zh-CN">实际到账前的售价（美元）</span><span class="lang-en" lang="en">Sale price (USD)</span></span><input id="wk-field-0" type="text" inputmode="decimal" maxlength="20" aria-describedby="wk-error" required></label><label for="wk-field-1"><span id="wk-label-1"><span class="lang-cn" lang="zh-CN">除运费外的全部变动成本</span><span class="lang-en" lang="en">Other variable costs (USD)</span></span><input id="wk-field-1" type="text" inputmode="decimal" maxlength="20" aria-describedby="wk-error" required></label><label for="wk-field-2"><span id="wk-label-2"><span class="lang-cn" lang="zh-CN">实际运费（美元）</span><span class="lang-en" lang="en">Shipping cost (USD)</span></span><input id="wk-field-2" type="text" inputmode="decimal" maxlength="20" aria-describedby="wk-error" required></label></div>
+    <p id="wk-error" class="wk-error" role="alert"></p>
+    <div class="wk-controls"><button type="submit" class="wk-primary"><span class="lang-cn" lang="zh-CN">计算运费上限</span><span class="lang-en" lang="en">Check the limit</span></button><button type="button" class="wk-plain" id="wk-example"><span class="lang-cn" lang="zh-CN">填入示例</span><span class="lang-en" lang="en">Use example</span></button></div>
+    <p class="wk-small"><span class="lang-cn" lang="zh-CN">免费使用，输入只在本页处理。</span><span class="lang-en" lang="en">Free to use. Entries stay on this page.</span></p>
+   </form>
+  </div>
+  <div class="wk-slip">
+   <div class="wk-top"><span id="wk-label"></span><span aria-hidden="true">ORDER / 01</span></div>
+   <div id="wk-output" tabindex="-1" aria-labelledby="wk-head" role="group">
+    <h3 id="wk-head"></h3>
+    <p id="wk-basis"></p>
+    <ol id="wk-list"></ol>
+   </div>
+   <div class="wk-controls wk-tools">
+    <button type="button" id="wk-copy"><span class="lang-cn" lang="zh-CN">复制结果</span><span class="lang-en" lang="en">Copy result</span></button>
+    <button type="button" id="wk-download"><span class="lang-cn" lang="zh-CN">下载 TXT ↓</span><span class="lang-en" lang="en">Save TXT ↓</span></button>
+    <button type="button" id="wk-share"><span class="lang-cn" lang="zh-CN">分享练习 ↗</span><span class="lang-en" lang="en">Share exercise ↗</span></button>
+   </div>
+   <p class="wk-small"><span class="lang-cn" lang="zh-CN">只分享当前练习和公开示例，输入和笔记不会进入链接。</span><span class="lang-en" lang="en">The link shares this exercise and its public example only. Entries and notes stay private.</span></p>
+   <p class="wk-small" role="status" id="wk-feedback"></p>
+  </div>
+ </div>
+ <details id="wk-service">
+  <summary><span><span class="lang-cn" lang="zh-CN">想复核订单成本？ · 可选咨询</span><span class="lang-en" lang="en">Review order costs · Optional</span></span><span aria-hidden="true" class="wk-plus"></span></summary>
+  <div class="wk-consult">
+   <div>
+    <h3><span class="lang-cn" lang="zh-CN">跨境订单成本</span><span class="lang-en" lang="en">Cross-border unit costs</span></h3>
+    <p><span class="lang-cn" lang="zh-CN">和 Andy 梳理客户来源、报价与订单成本，先核实哪些费用还没计入。</span><span class="lang-en" lang="en">Review your acquisition channel, quote and missing costs with Andy.</span></p>
+    <p class="wk-small"><span class="lang-cn" lang="zh-CN">可先整理问题，再自行联系。范围、费用和交付时间须双方确认，不保证经营结果。</span><span class="lang-en" lang="en">Prepare a question before contacting Andy. Agree on scope, fees and timing directly. Business outcomes vary.</span></p>
+    <a id="wk-offer" href="https://metaver.vip/services" rel="noopener noreferrer" target="_blank"><span class="lang-cn" lang="zh-CN">查看 Andy 的服务 ↗</span><span class="lang-en" lang="en">Explore Andy’s services ↗</span></a>
+   </div>
+   <div>
+    <form id="wk-ask" novalidate autocomplete="off">
+     <label for="wk-goal"><span class="lang-cn" lang="zh-CN">这次希望解决什么？请勿填写个人信息或客户资料。</span><span class="lang-en" lang="en">What do you want to resolve? Leave out names and customer data.</span></label>
+     <textarea id="wk-goal" rows="2" maxlength="240" aria-describedby="wk-ask-error"></textarea>
+     <label for="wk-time"><span class="lang-cn" lang="zh-CN">希望何时开始？</span><span class="lang-en" lang="en">When do you want to start?</span></label>
+     <select id="wk-time" aria-describedby="wk-ask-error"><option value="" data-english="Select a time frame">请选择时间</option><option value="week" data-english="Within a week">一周内</option><option value="month" data-english="Within a month">一个月内</option><option value="later" data-english="Later than a month">一个月以后</option></select>
+     <p id="wk-ask-error" class="wk-error" role="alert"></p>
+     <button type="submit" class="wk-primary"><span class="lang-cn" lang="zh-CN">预览咨询摘要</span><span class="lang-en" lang="en">Preview request</span></button>
+    </form>
+    <div id="wk-preview" hidden>
+     <label for="wk-text"><span class="lang-cn" lang="zh-CN">尚未发送。检查内容后，自行复制给 Andy。</span><span class="lang-en" lang="en">Not sent. Review the request and copy it to Andy yourself.</span></label>
+     <textarea readonly id="wk-text" rows="6"></textarea>
+     <div class="wk-controls"><button id="wk-copy-request" type="button" class="wk-primary"><span class="lang-cn" lang="zh-CN">复制摘要</span><span class="lang-en" lang="en">Copy request</span></button><button id="wk-copy-id" type="button" class="wk-plain"><span class="lang-cn" lang="zh-CN">复制微信 AIPMAndy</span><span class="lang-en" lang="en">Copy WeChat ID AIPMAndy</span></button></div>
+    </div>
+   </div>
+  </div>
+ </details>
+</div>
 <div id="author-links" class="deck-author"><div class="deck-width">
     <div class="deck-id"><span>Andy</span><span><span class="lang-cn" lang="zh-CN">微信 </span><span class="lang-en" lang="en">WeChat </span><strong>AIPMAndy</strong></span>
     <button type="button" data-copy-id><span class="lang-cn" lang="zh-CN">复制微信号</span><span class="lang-en" lang="en">Copy ID</span></button><span class="wechat-feedback" role="status"></span></div>
@@ -561,7 +694,7 @@ body button.browse-catalog:hover{background:#174ac2;color:#fff}
     timer = setTimeout(() => { el.textContent = ''; },3200);
   }
   async function copy(value, success) {
-    try { await navigator.clipboard.writeText(value); tell(success); }
+    try { await navigator.clipboard.writeText(value); tell(success); return true; }
     catch {
       const modal = one('#deck-copy'), input = modal.querySelector('textarea');
       input.value = value;
@@ -585,6 +718,7 @@ body button.browse-catalog:hover{background:#174ac2;color:#fff}
   function publicLink(){
     const target = new URL(one('link[rel="canonical"]').href);
     target.searchParams.set('lang',lang);
+    target.searchParams.set('via','share');
     target.searchParams.set('shipping',one('#xb-rate').value);
     return target.toString();
   }
@@ -633,6 +767,231 @@ body button.browse-catalog:hover{background:#174ac2;color:#fff}
     ship.dispatchEvent(new Event('input',{bubbles:true}));
   });
   language();
+  // Entries and draft text live in this page only. Event names carry no input values.
+  function installWorksheet(config) {
+    const panel=one('#worksheet');
+    if(!panel)return;
+    const by=id=>one('#wk-'+id);
+    const inputs=all('#wk-form input');
+    const text=v=>Array.isArray(v)?say(...v):v;
+    const example=()=>config.example.map(text);
+    const form=by('form'), request=by('ask');
+    const source=query.get('via')==='share'?'share':!document.referrer?'direct':document.referrer.startsWith(location.origin+'/')?'internal':'referral';
+    const events=Object.create(null);
+    function record(action){
+      events[action]=(events[action]||0)+1;
+      panel.dispatchEvent(new CustomEvent('freekit:activity',{bubbles:true,detail:{source,action,count:events[action],tool:config.code}}));
+    }
+    const invalidLink=query.has('exercise')&&query.get('exercise')!=='1';
+    let current=position;
+    let usedExample=false, complete=false, changed=false, resultText='';
+    const drafts=new Map();
+    const labels=()=>Array.isArray(config.form[0][0])?config.form[position]:config.form;
+    const label=()=>config.sections?text(config.sections[position]):
+      choices[position]?.innerText.replace(/^\d+\s*/,'').trim()||say('单笔成本','Unit costs');
+    const choice=()=>text(config.steps[position]);
+    const trimValues=()=>inputs.map(input=>input.value.trim());
+    function clearError(where){
+      by(where===request?'ask-error':'error').textContent='';
+      where.querySelectorAll('[aria-invalid]').forEach(el=>el.removeAttribute('aria-invalid'));
+    }
+    function error(where,input,message){
+      by(where===request?'ask-error':'error').textContent=message;
+      input.setAttribute('aria-invalid','true');input.focus();
+    }
+    function check(){
+      clearError(form);
+      const vals=trimValues();
+      for(let n=0;n<vals.length;n++){
+        const raw=vals[n], name=text(labels()[n]), kind=inputs[n].inputMode;
+        if(!raw)return error(form,inputs[n],say('请填写「'+name+'」。','Enter a value for “'+name+'”.'));
+        if(kind==='numeric'&&(!/^\d{1,9}$/.test(raw)||(!n&&Number(raw)===0)))
+          return error(form,inputs[n],say(n?'请输入不超过九位的非负整数。':'样本数须为大于零的整数，最多九位。',n?'Use zero or a positive whole number, up to nine digits.':'Use a positive sample size, up to nine digits.'));
+        if(kind==='decimal'&&(!/^\d{1,8}(?:\.\d{1,2})?$/.test(raw)||((!n||config.operation==='orders')&&Number(raw)===0)))
+          return error(form,inputs[n],say('请检查「'+name+'」。金额最多八位整数、两位小数，售价和单笔贡献须为正。','Check “'+name+'”. Use up to eight digits and two decimals. Sale price and contribution must be positive.'));
+        if(kind==='text'&&raw.length<2)
+          return error(form,inputs[n],say('请把「'+name+'」写得更具体。','Add a little detail to “'+name+'”.'));
+      }
+      if(config.operation==='rate'&&Number(vals[1])>Number(vals[0]))
+        return error(form,inputs[1],say('第二项应是第一项的子集，不能超过总数。','The second count cannot exceed the first.'));
+      return true;
+    }
+    function outcome(values){
+      const [a,b,c]=values, next=choice();
+      const cents=x=>Math.round(Number(x)*100);
+      const usd=x=>(x<0?'−$':'$')+(Math.abs(x)/100).toFixed(2);
+      const ceiling=cents(a)-cents(b), contribution=ceiling-cents(c);
+      return [usd(contribution)+say(' / 单',' per order'),
+        usd(cents(a))+' − '+usd(cents(b))+' − '+usd(cents(c))+'\n'+say('订单贡献，未扣固定成本。','Contribution before fixed costs.'),
+        [ceiling<0?say('免运费仍亏损，先核实售价和变动成本。','Even free shipping leaves a loss. Check pricing and variable costs.'):
+         say('不亏损的运费上限为 ','Break-even shipping limit: ')+usd(ceiling)+say('。','.'),
+         contribution<0?say('每笔还差 ','Shortfall per order: ')+usd(-contribution)+say('，扩大投放前先复核成本。','. Recheck costs before increasing ad spend.'):next]];
+    }
+    function draw(){
+      const vals=complete?trimValues():example();
+      const [headline,basis,items]=outcome(vals);
+      const kind=complete&&!usedExample?say('本次结果','Your result'):say('教学示例','Worked example');
+      by('label').textContent=kind;
+      by('head').textContent=headline;
+      by('basis').textContent=basis;
+
+      by('list').replaceChildren(...items.map(item=>{
+        const li=document.createElement('li');li.textContent=item;return li;
+      }));
+      by('feedback').textContent=changed?say('输入已改变。重新提交前显示示例。','Inputs changed. Showing the example until you submit again.'):'';
+      resultText=[text(config.title),kind+' · '+label(),headline,basis,...items.map((s,i)=>(i+1)+'. '+s),'',say('练习来源','Exercise')+' · '+one('link[rel="canonical"]').href].join('\n');
+    }
+    function refresh(){
+      clearError(form);clearError(request);
+      if(current!==position){
+        drafts.set(current,{values:trimValues(),usedExample,complete,changed});
+        const old=drafts.get(position);current=position;
+        usedExample=!!old?.usedExample;complete=!!old?.complete;changed=!!old?.changed;
+        inputs.forEach((input,n)=>input.value=old?.values[n]||'');
+        resetPreview();
+      }
+      labels().forEach((name,i)=>{
+        by('label-'+i).textContent=text(name);
+        inputs[i].placeholder=say('例如，','e.g. ')+example()[i];
+        if(usedExample)inputs[i].value=example()[i];
+      });
+      by('goal').placeholder=text(config.ask);
+      by('choice').textContent=label();
+      if(query.has('exercise')){
+        by('received').hidden=false;
+        by('received').textContent=invalidLink?say('这个版本的链接无法识别。可以从当前示例开始。','Unknown link version. Start with the current example.'):
+          say('你打开的是公开练习。用下方示例试一次，或直接填自己的信息。','This is a shared exercise. Try the example or use your own inputs.');
+      }
+      draw();
+      if(!by('preview').hidden)draft();
+      one('#deck-toast').textContent='';
+      const description=one('meta[name="description"]').content;
+      const title=document.title;
+      for(const [key,value]of Object.entries({'og:title':title,'og:description':description,'og:locale':say('zh_CN','en_US'),'twitter:title':title,'twitter:description':description})){
+        const tag=one('meta[property="'+key+'"],meta[name="'+key+'"]');
+        if(tag)tag.content=value;
+      }
+    }
+    function show(){
+      draw();
+      const output=by('output');
+      output.focus({preventScroll:true});
+      if(output.getBoundingClientRect().bottom>innerHeight-30||output.getBoundingClientRect().top<85)
+        output.scrollIntoView({block:'start'});
+    }
+    form.addEventListener('input',()=>{
+      clearError(form);usedExample=false;changed=changed||complete;complete=false;draw();
+    });
+    form.addEventListener('submit',event=>{
+      event.preventDefault();
+      if(!check())return;
+      complete=true;changed=false;show();
+      record(usedExample?'example':'activation');
+      if(!usedExample&&source==='share')record('share_activation');
+    });
+    by('example').addEventListener('click',()=>{
+      clearError(form);
+      inputs.forEach((input,i)=>input.value=example()[i]);
+      usedExample=true;complete=true;changed=false;show();record('example');
+    });
+    by('copy').addEventListener('click',async()=>{
+      if(await copy(resultText,say('结果已复制','Result copied')))record('result_copy');
+    });
+    by('download').addEventListener('click',()=>{
+      const a=document.createElement('a');
+      const file=new Blob(['\uFEFF',resultText],{type:'text/plain;charset=utf-8'});
+      const url=URL.createObjectURL(file);
+      a.href=url;a.download=languageKey.split('/')[0]+'-exercise.txt';
+      a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);
+      by('feedback').textContent=say('已请求下载。请查看浏览器下载列表。','Download requested. Check your browser downloads.');
+      record('result_download_request');
+    });
+    by('share').addEventListener('click',async()=>{
+      const url=new URL(publicLink());
+      url.searchParams.set('via','share');
+      url.searchParams.set('exercise','1');
+      url.hash='worksheet';
+      if(await copy(url.href,say('已复制练习链接，未附带输入内容','Exercise link copied without your entries')))record('exercise_link_copied');
+    });
+    function resetPreview(){
+      clearError(request);by('preview').hidden=true;by('text').value='';
+    }
+    function draft(){
+      const time=by('time').selectedOptions[0].textContent.trim();
+      by('text').value=[
+        say('Andy 你好，我想咨询','Hi Andy, I’d like to discuss ')+text(config.subject)+' · '+label(),
+        say('希望解决的问题','My goal')+' — '+by('goal').value.trim(),
+        say('希望开始的时间','Preferred start')+' — '+time,
+        say('想先确认适合的服务、交付内容、时间与费用。','Could we confirm the scope, deliverables, timing and fees?'),
+        say('练习来源','Exercise')+' · '+one('link[rel="canonical"]').href
+      ].join('\n');
+      by('text').scrollTop=0;
+    }
+    request.addEventListener('input',resetPreview);
+    request.addEventListener('submit',e=>{
+      e.preventDefault();resetPreview();
+      if(by('goal').value.trim().length<4)
+        return error(request,by('goal'),say('请用一句话写下希望解决的问题。','Describe the specific problem in one sentence.'));
+      if(!by('time').value)
+        return error(request,by('time'),say('请选择希望开始的时间。','Choose a preferred start time.'));
+      draft();by('preview').hidden=false;by('text').focus();by('text').setSelectionRange(0,0);by('text').scrollTop=0;record('brief_ready');
+    });
+    by('copy-request').addEventListener('click',async()=>{
+      if(await copy(by('text').value,say('摘要已复制，尚未发送','Request copied, not sent')))record('brief_copied');
+    });
+    by('copy-id').addEventListener('click',async()=>{
+      if(await copy('AIPMAndy',say('微信号已复制','WeChat ID copied')))record('contact_copy');
+    });
+    by('offer').addEventListener('click',()=>record('service_open'));
+    by('service').addEventListener('toggle',()=>{if(by('service').open)record('consult_interest')});
+    one('[data-language]').addEventListener('click',refresh);
+    new MutationObserver(()=>{if(current!==position)refresh();}).observe(start,{attributes:true,attributeFilter:['data-step']});
+    refresh();record('visit');
+    if(source==='share')record('share_open');
+  }
+  installWorksheet({
+  "code": "USD / ORDER",
+  "title": [
+    "一单最多承担多少运费？",
+    "How much shipping can one order cover?"
+  ],
+  "operation": "margin",
+  "form": [
+    [
+      "实际到账前的售价（美元）",
+      "Sale price (USD)"
+    ],
+    [
+      "除运费外的全部变动成本",
+      "Other variable costs (USD)"
+    ],
+    [
+      "实际运费（美元）",
+      "Shipping cost (USD)"
+    ]
+  ],
+  "example": [
+    "39",
+    "26.62",
+    "8"
+  ],
+  "subject": [
+    "跨境订单成本",
+    "Cross-border unit costs"
+  ],
+  "ask": [
+    "例如，退货后还剩多少投放空间",
+    "How much can I spend on ads after returns?"
+  ],
+  "steps": [
+    [
+      "用一笔已结算订单核对平台费、收款费、退货准备和广告费，避免重复计入运费。",
+      "Check platform fees, payment fees, return allowance and ads against a settled order. Count shipping once."
+    ]
+  ],
+  "sections": null
+});
+
 })();
 
 // Original evidence, customer disclosures and source documents stay in Chinese.
@@ -1107,7 +1466,7 @@ body button.browse-catalog:hover{background:#174ac2;color:#fff}
     }
     if (previous.has(node) || !/[\u3400-\u9fff]/.test(value)) return;
     const parent=node.parentElement;
-    if(!parent || parent.closest('.deck,.deck-mast,#author-links,#deck-toast,#deck-copy,script,style,textarea,pre,code,dialog')) return;
+    if(!parent || parent.closest('#worksheet,.deck,.deck-mast,#author-links,#deck-toast,#deck-copy,script,style,textarea,pre,code,dialog')) return;
     let translation=strings.get(value);
     if(!translation) {
       const clean=value

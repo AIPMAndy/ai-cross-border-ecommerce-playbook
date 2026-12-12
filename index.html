@@ -41,7 +41,7 @@
 <div class="xb-brief">
 <div class="deck-kicker"><span class="lang-cn" lang="zh-CN">跨境电商 · 单笔试算</span><span class="lang-en" lang="en">Cross-border · Unit economics</span></div>
 <h1><span class="lang-cn" lang="zh-CN">运费再涨一点，<br>这单还赚吗？</span><span class="lang-en" lang="en">How much can<br>shipping eat up?</span></h1>
-<p class="deck-intro"><span class="lang-cn" lang="zh-CN">拖动运费，看一笔订单还能留下多少钱。再核对收款、备货和退货的成本。</span><span class="lang-en" lang="en">Move the shipping slider to see what’s left per sale. Then check payments, stock and returns.</span></p>
+<p class="deck-intro"><span class="lang-cn" lang="zh-CN">拖动运费，看一笔订单还能留下多少钱。再核对收款、备货和退货的成本。</span><span class="lang-en" lang="en">Move the shipping slider to see what’s left per sale. Then check payments, stock and returns.</span><a class="wk-jump" href="#worksheet"><span class="lang-cn" lang="zh-CN">复核我的运费上限</span><span class="lang-en" lang="en">Check my shipping limit</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v13m-6-6 6 6 6-6"/></svg></a></p>
 <div class="deck-actions"><a href="#advisor" class="deck-cta"><span class="lang-cn" lang="zh-CN">选择出海路线</span><span class="lang-en" lang="en">Find my route</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><button type="button" class="deck-share" data-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 10a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2"/></svg><span class="lang-cn" lang="zh-CN">分享试算</span><span class="lang-en" lang="en">Share example</span></button></div>
 <svg class="xb-box" viewBox="0 0 470 226" aria-hidden="true">
     <defs><linearGradient id="xbside" x2="1" y2="1"><stop stop-color="#2554cb"/><stop offset="1" stop-color="#172f87"/></linearGradient></defs>
@@ -72,6 +72,63 @@
  <div class="xb-end"><a href="#calculator" class="deck-text"><span class="lang-cn" lang="zh-CN">填写完整成本</span><span class="lang-en" lang="en">Enter all costs</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><i></i></div>
 </div>
 </div></div>
+<div id="worksheet" role="region" tabindex="-1" aria-labelledby="wk-title">
+ <div class="wk-grid">
+  <div class="wk-left">
+   <div class="wk-kicker"><span>USD / ORDER</span><span id="wk-choice"></span></div>
+   <h2 id="wk-title"><span class="lang-cn" lang="zh-CN">一单最多承担多少运费？</span><span class="lang-en" lang="en">How much shipping can one order cover?</span></h2>
+   <p id="wk-desc"><span class="lang-cn" lang="zh-CN">按美元填同一订单的金额。运费和上面的示例滑杆分开计算。</span><span class="lang-en" lang="en">Use USD for one order. These figures stay separate from the example slider.</span></p>
+   <p id="wk-received" hidden></p>
+   <form id="wk-form" novalidate autocomplete="off" aria-labelledby="wk-title">
+    <div class="wk-fields"><label for="wk-field-0"><span id="wk-label-0"><span class="lang-cn" lang="zh-CN">实际到账前的售价（美元）</span><span class="lang-en" lang="en">Sale price (USD)</span></span><input id="wk-field-0" type="text" inputmode="decimal" maxlength="20" aria-describedby="wk-error" required></label><label for="wk-field-1"><span id="wk-label-1"><span class="lang-cn" lang="zh-CN">除运费外的全部变动成本</span><span class="lang-en" lang="en">Other variable costs (USD)</span></span><input id="wk-field-1" type="text" inputmode="decimal" maxlength="20" aria-describedby="wk-error" required></label><label for="wk-field-2"><span id="wk-label-2"><span class="lang-cn" lang="zh-CN">实际运费（美元）</span><span class="lang-en" lang="en">Shipping cost (USD)</span></span><input id="wk-field-2" type="text" inputmode="decimal" maxlength="20" aria-describedby="wk-error" required></label></div>
+    <p id="wk-error" class="wk-error" role="alert"></p>
+    <div class="wk-controls"><button type="submit" class="wk-primary"><span class="lang-cn" lang="zh-CN">计算运费上限</span><span class="lang-en" lang="en">Check the limit</span></button><button type="button" class="wk-plain" id="wk-example"><span class="lang-cn" lang="zh-CN">填入示例</span><span class="lang-en" lang="en">Use example</span></button></div>
+    <p class="wk-small"><span class="lang-cn" lang="zh-CN">免费使用，输入只在本页处理。</span><span class="lang-en" lang="en">Free to use. Entries stay on this page.</span></p>
+   </form>
+  </div>
+  <div class="wk-slip">
+   <div class="wk-top"><span id="wk-label"></span><span aria-hidden="true">ORDER / 01</span></div>
+   <div id="wk-output" tabindex="-1" aria-labelledby="wk-head" role="group">
+    <h3 id="wk-head"></h3>
+    <p id="wk-basis"></p>
+    <ol id="wk-list"></ol>
+   </div>
+   <div class="wk-controls wk-tools">
+    <button type="button" id="wk-copy"><span class="lang-cn" lang="zh-CN">复制结果</span><span class="lang-en" lang="en">Copy result</span></button>
+    <button type="button" id="wk-download"><span class="lang-cn" lang="zh-CN">下载 TXT ↓</span><span class="lang-en" lang="en">Save TXT ↓</span></button>
+    <button type="button" id="wk-share"><span class="lang-cn" lang="zh-CN">分享练习 ↗</span><span class="lang-en" lang="en">Share exercise ↗</span></button>
+   </div>
+   <p class="wk-small"><span class="lang-cn" lang="zh-CN">只分享当前练习和公开示例，输入和笔记不会进入链接。</span><span class="lang-en" lang="en">The link shares this exercise and its public example only. Entries and notes stay private.</span></p>
+   <p class="wk-small" role="status" id="wk-feedback"></p>
+  </div>
+ </div>
+ <details id="wk-service">
+  <summary><span><span class="lang-cn" lang="zh-CN">想复核订单成本？ · 可选咨询</span><span class="lang-en" lang="en">Review order costs · Optional</span></span><span aria-hidden="true" class="wk-plus"></span></summary>
+  <div class="wk-consult">
+   <div>
+    <h3><span class="lang-cn" lang="zh-CN">跨境订单成本</span><span class="lang-en" lang="en">Cross-border unit costs</span></h3>
+    <p><span class="lang-cn" lang="zh-CN">和 Andy 梳理客户来源、报价与订单成本，先核实哪些费用还没计入。</span><span class="lang-en" lang="en">Review your acquisition channel, quote and missing costs with Andy.</span></p>
+    <p class="wk-small"><span class="lang-cn" lang="zh-CN">可先整理问题，再自行联系。范围、费用和交付时间须双方确认，不保证经营结果。</span><span class="lang-en" lang="en">Prepare a question before contacting Andy. Agree on scope, fees and timing directly. Business outcomes vary.</span></p>
+    <a id="wk-offer" href="https://metaver.vip/services" rel="noopener noreferrer" target="_blank"><span class="lang-cn" lang="zh-CN">查看 Andy 的服务 ↗</span><span class="lang-en" lang="en">Explore Andy’s services ↗</span></a>
+   </div>
+   <div>
+    <form id="wk-ask" novalidate autocomplete="off">
+     <label for="wk-goal"><span class="lang-cn" lang="zh-CN">这次希望解决什么？请勿填写个人信息或客户资料。</span><span class="lang-en" lang="en">What do you want to resolve? Leave out names and customer data.</span></label>
+     <textarea id="wk-goal" rows="2" maxlength="240" aria-describedby="wk-ask-error"></textarea>
+     <label for="wk-time"><span class="lang-cn" lang="zh-CN">希望何时开始？</span><span class="lang-en" lang="en">When do you want to start?</span></label>
+     <select id="wk-time" aria-describedby="wk-ask-error"><option value="" data-english="Select a time frame">请选择时间</option><option value="week" data-english="Within a week">一周内</option><option value="month" data-english="Within a month">一个月内</option><option value="later" data-english="Later than a month">一个月以后</option></select>
+     <p id="wk-ask-error" class="wk-error" role="alert"></p>
+     <button type="submit" class="wk-primary"><span class="lang-cn" lang="zh-CN">预览咨询摘要</span><span class="lang-en" lang="en">Preview request</span></button>
+    </form>
+    <div id="wk-preview" hidden>
+     <label for="wk-text"><span class="lang-cn" lang="zh-CN">尚未发送。检查内容后，自行复制给 Andy。</span><span class="lang-en" lang="en">Not sent. Review the request and copy it to Andy yourself.</span></label>
+     <textarea readonly id="wk-text" rows="6"></textarea>
+     <div class="wk-controls"><button id="wk-copy-request" type="button" class="wk-primary"><span class="lang-cn" lang="zh-CN">复制摘要</span><span class="lang-en" lang="en">Copy request</span></button><button id="wk-copy-id" type="button" class="wk-plain"><span class="lang-cn" lang="zh-CN">复制微信 AIPMAndy</span><span class="lang-en" lang="en">Copy WeChat ID AIPMAndy</span></button></div>
+    </div>
+   </div>
+  </div>
+ </details>
+</div>
 <div id="author-links" class="deck-author"><div class="deck-width">
     <div class="deck-id"><span>Andy</span><span><span class="lang-cn" lang="zh-CN">微信 </span><span class="lang-en" lang="en">WeChat </span><strong>AIPMAndy</strong></span>
     <button type="button" data-copy-id><span class="lang-cn" lang="zh-CN">复制微信号</span><span class="lang-en" lang="en">Copy ID</span></button><span class="wechat-feedback" role="status"></span></div>
