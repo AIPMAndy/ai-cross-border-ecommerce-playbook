@@ -48,7 +48,7 @@
 **152 页 · A5 手机阅读版 · 可点击目录 · 1.03 MB**  
 整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
 
-**作者与服务（广告）**：AI 酋长 Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
+**作者与服务（广告）**：AI酋长Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
 <!-- andy-pdf-edition:end -->
 
 ---
@@ -61,7 +61,7 @@
 
 我们按第一性原理与“删掉不必要的环节→简化→加速→自动化”的顺序组织。**没有可用支付、没有真实履约、没有正的广告前贡献时，先不要花钱投放。** AI适合做需求归类、竞品信息整理、英文商品页和广告创意版本，不适合替你编造销量、评价、商品认证或已到账收入。
 
-作者：**AI 酋长 Andy** · [GitHub](https://github.com/AIPMAndy) · [官网](https://metaver.vip/)。免费知识资源，欢迎提交事实纠错、真实匿名案例和教学优化。
+作者：**AI酋长Andy** · [GitHub](https://github.com/AIPMAndy) · [官网](https://metaver.vip/)。免费知识资源，欢迎提交事实纠错、真实匿名案例和教学优化。
 
 ## V2.0 真正升级了什么？
 
@@ -208,7 +208,7 @@ git push -u origin main
 
 ## 联系作者与商业合作
 
-**AI 酋长 Andy**
+**AI酋长Andy**
 
 - 个人微信：`AIPMAndy`（添加可备注「跨境电商」）
 - 个人官网：[metaver.vip](https://metaver.vip/)
