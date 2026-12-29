@@ -40,8 +40,11 @@ class TestPublication(unittest.TestCase):
         urls = {x.findtext(ns + "loc"): x.findtext(ns + "lastmod") for x in root.findall(ns + "url")}
         self.assertEqual(urls[BASE], "2026-11-20")
         self.assertEqual(urls[BASE + "sources.html"], "2026-11-20")
-        self.assertIn(BASE + "offline.html", urls)
-        self.assertIsNone(urls[BASE + "offline.html"])
+        self.assertNotIn(BASE + "offline.html", urls)
+        offline = (ROOT / "offline.html").read_text("utf-8")
+        self.assertEqual(re.findall(r'<link rel="canonical" href="([^"]+)">', offline), [BASE])
+        self.assertIn('id="worked-example"',offline)
+        self.assertIn('href="offline.html"',(ROOT / "index.html").read_text("utf-8"))
 
     def test_ledger_and_pdf_unchanged(self):
         with (ROOT / "research/source-register.csv").open("r", encoding="utf-8-sig", newline="") as fh:

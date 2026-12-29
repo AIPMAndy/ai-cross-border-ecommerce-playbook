@@ -1,0 +1,154 @@
+{
+  "product": "ai-cross-border-ecommerce-playbook",
+  "title": {
+    "zh": "跨境订单贡献",
+    "en": "Order contribution"
+  },
+  "canonical": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/",
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "access": {
+    "login": false,
+    "submission": false,
+    "api": false,
+    "writes": false,
+    "scope": "Local worksheet only. No progress updates, messages or payments."
+  },
+  "privacy": {
+    "zh": "输入只在本页处理。不要填写客户资料，也不要将输入放进链接。",
+    "en": "Entries stay on this page. Omit customer data and keep inputs out of links."
+  },
+  "evidence": {
+    "zh": "教学模拟，链接说明方法，示例数字不代表实际经营结果。",
+    "en": "Simulations only. Sources document the method. Figures are not observed results."
+  },
+  "reading": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/llms.txt",
+  "guide": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/agent-guide.md",
+  "reference": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/#worked-example",
+  "rule": {
+    "zh": "同一币种，非负数，最多 8 位整数和 2 位小数。",
+    "en": "Enter nonnegative amounts in one currency. Use up to eight whole digits and two decimals."
+  },
+  "method": {
+    "zh": "运费上限 = 售价 − 其他变动成本。订单贡献 = 上限 − 运费。按美分计算。",
+    "en": "Shipping limit = price − other variable costs. Contribution = limit − shipping. Use cents."
+  },
+  "validation": {
+    "zh": "售价为正，另两项可为零。上限若为负，零运费也无法保本。",
+    "en": "Price must be positive. Other costs can be zero. A negative limit means a loss even at zero shipping."
+  },
+  "conversion": {
+    "zh": "用真实结算单核对已付订单、退款和逐单费用。",
+    "en": "Reconcile settled orders, refunds and costs."
+  },
+  "actions": {
+    "form": "#wk-form",
+    "submit": "#wk-form button[type=\"submit\"]",
+    "example": "#wk-example",
+    "label": "#wk-label",
+    "result": "#wk-head",
+    "explanation": "#wk-basis",
+    "steps": "#wk-list",
+    "error": "#wk-error"
+  },
+  "onError": {
+    "zh": "核对标错的字段后重试。错误时仍可见的教学示例不能当作结果。",
+    "en": "Correct the indicated field and resubmit. Do not read a worked example as the result of a failed calculation."
+  },
+  "tasks": [
+    {
+      "id": "exercise-1",
+      "entry": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/?lang=zh#worksheet",
+      "question": {
+        "zh": "售价 39 美元，运费涨到多少会亏？",
+        "en": "How much shipping can a $39 order absorb?"
+      },
+      "answer": {
+        "zh": "其他变动成本为 26.62 美元，运费上限为 39 − 26.62 = 12.38 美元。运费 8 美元时，每单贡献 4.38 美元。超过上限，单笔贡献为负。",
+        "en": "With $26.62 in other variable costs, $39 − $26.62 leaves $12.38 for shipping. At $8 shipping the order contributes $4.38. Above $12.38 the contribution is negative."
+      },
+      "limits": {
+        "zh": "同一订单、同一币种，运费只扣一次。平台费、退款预留和获客费需计入其他成本。固定费用另算。实际成交须核对订单结算及退款记录。",
+        "en": "Count shipping once. Include platform fees, expected refunds and acquisition costs in other costs. Deduct fixed costs separately. Verify sales against settlement and refund records."
+      },
+      "fields": [
+        {
+          "name": "price_usd",
+          "selector": "#wk-field-0",
+          "label": {
+            "zh": "实际到账前的售价（美元）",
+            "en": "Sale price (USD)"
+          },
+          "unit": "USD",
+          "required": true,
+          "example": "39.00",
+          "type": "decimal",
+          "minimum": "0.01",
+          "maximum": "99999999.99",
+          "precision": 2
+        },
+        {
+          "name": "other_variable_costs_usd",
+          "selector": "#wk-field-1",
+          "label": {
+            "zh": "除运费外的全部变动成本",
+            "en": "Other variable costs (USD)"
+          },
+          "unit": "USD",
+          "required": true,
+          "example": "26.62",
+          "type": "decimal",
+          "minimum": "0.00",
+          "maximum": "99999999.99",
+          "precision": 2
+        },
+        {
+          "name": "shipping_usd",
+          "selector": "#wk-field-2",
+          "label": {
+            "zh": "实际运费（美元）",
+            "en": "Shipping cost (USD)"
+          },
+          "unit": "USD",
+          "required": true,
+          "example": "8.00",
+          "type": "decimal",
+          "minimum": "0.00",
+          "maximum": "99999999.99",
+          "precision": 2
+        }
+      ],
+      "expected": {
+        "headlineIncludes": "$4.38",
+        "contribution_usd": "4.38",
+        "shipping_ceiling_usd": "12.38"
+      },
+      "workedExample": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/#exercise-1",
+      "source": [
+        {
+          "name": {
+            "zh": "第 5 份手册 · 订单成本",
+            "en": "5 · Order costs"
+          },
+          "url": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/playbooks/05-economics.md"
+        },
+        {
+          "name": {
+            "zh": "完整利润表",
+            "en": "Order calculator"
+          },
+          "url": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/#calculator"
+        }
+      ],
+      "next": {
+        "title": {
+          "zh": "填完整成本表",
+          "en": "Check all costs"
+        },
+        "url": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/#calculator"
+      }
+    }
+  ]
+}

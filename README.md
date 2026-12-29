@@ -71,12 +71,12 @@
 |---|---|---|---|
 | 30秒路线诊断 | 真实主体、优势、预算、支付状态、市场 | 当前可行的验证路径+阻塞点 | [网页路线诊断](index.html#advisor) |
 | 7天启动路线 | 目标市场与真实能力 | 7天逐日输入/操作/验收/失败回退 | [START-HERE](START-HERE.md) |
-| 12份深度实战手册 | 真实需求、商品事实、平台条件 | 资格→选品→供应商→商品页→获客→复盘全链路 | [playbooks](playbooks/) |
+| 12份深度实战手册 | 真实需求、商品事实、平台条件 | 资格→选品→供应商→商品页→获客→复盘全链路 | [playbooks](https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook/tree/main/playbooks) |
 | 逐单利润+压力测试 | 售价、供应商成本、费率、CAC | 广告前/后贡献、可承受CAC、5档价格/运费/获客压力 | [利润计算器](index.html#calculator) |
 | 首批现金占用 | 数量、预付款、物流、样品、广告和缓冲 | 首批需准备多少现金 | [现金计算器](index.html#cashflow) |
 | Python可复算模型 | JSON报价样本 | 完整单位经济、压力测试、首批现金估计 | [unit_economics.py](tools/unit_economics.py) |
 | 第一单完整干跑 | 30条需求/报价/样品/支付/物流 | 明确每步需要什么证据、什么时候不能继续 | [样例](examples/first-order-dry-run.md) |
-| 可编辑业务表 | 真实原文、订单与付款凭证 | 资格、客户、SKU、供应商、询价、现金、漏斗与决策档案 | [templates](templates/) |
+| 可编辑业务表 | 真实原文、订单与付款凭证 | 资格、客户、SKU、供应商、询价、现金、漏斗与决策档案 | [templates](https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook/tree/main/templates) |
 | 25案可溯源账本 | 案例原始URL | 谁披露的/能得出什么/不能得出什么 | [证据账本](research/case-evidence-ledger.csv) |
 | 5个真实案例深拆 | 公开案例和待验证的假设 | 从案例到产品/广告/财务/质检实验的步骤 | [案例深拆](research/deep-case-studies.md) |
 | 实时规则核对入口 | 经营国、销售国、具体类目 | 重要限制的官方核对链接 | [政策监视表](research/policy-watch.md) |
@@ -112,7 +112,7 @@
 | 有没有完整案例能照做 | [23三套跟拍演练](chapters/23.md) | 三份不虚构订单的完整演练 |
 | 每天做什么 | [24与30天实战](chapters/24.md) | 30天逐日验收、Go/Pivot/Stop结论 |
 
-完整章节请查看 [`chapters/`](chapters/) 下01–24。每一章含4条操作卡，目标、操作、验收、卡住时的处理方式和证据要求。**V2.0给96张卡增加了对应的深度实操入口**：直接打开卡片中的「具体实操教程」可继续操作。
+完整章节请查看 [`chapters/`](https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook/tree/main/chapters) 下01–24。每一章含4条操作卡，目标、操作、验收、卡住时的处理方式和证据要求。**V2.0给96张卡增加了对应的深度实操入口**：直接打开卡片中的「具体实操教程」可继续操作。
 
 ## 哪条跨境变现路线更适合你？
 
@@ -200,7 +200,7 @@ git push -u origin main
 
 ## 质量与贡献
 
-对抗式审核覆盖账号资格、支付、商品合规、选品证据、售后、现金流、单位经济、AI因果、版权、离线可用性、移动端和内容同步等22个攻击点。详见[审核报告](research/red-team.md)和[测试脚本](tests/)。
+对抗式审核覆盖账号资格、支付、商品合规、选品证据、售后、现金流、单位经济、AI因果、版权、离线可用性、移动端和内容同步等22个攻击点。详见[审核报告](research/red-team.md)和[测试脚本](https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook/tree/main/tests)。
 
 欢迎提交新案例：必须给出**商家/平台、原文URL、发布日期或事件日期、具体行为、结果的统计口径、是否真的使用AI**；无来源的“日入千刀”不收录。提交前阅读[贡献指南](CONTRIBUTING.md)。
 

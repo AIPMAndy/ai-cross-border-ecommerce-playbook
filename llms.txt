@@ -9,6 +9,18 @@
 - 语言：中文（zh-CN）
 - 最近更新：2026-11-20
 
+## [练习与方法出处](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/#worked-example)
+
+[智能体指南](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/agent-guide.md) · [JSON 输入、错误及预期输出](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/task-examples.json) · [打开练习](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/#worksheet)
+
+教学模拟，链接说明方法，示例数字不代表实际经营结果。无需登录。输入只在本页处理。不要填写客户资料，也不要将输入放进链接。
+
+运费上限 = 售价 − 其他变动成本。订单贡献 = 上限 − 运费。按美分计算。售价为正，另两项可为零。上限若为负，零运费也无法保本。
+
+用真实结算单核对已付订单、退款和逐单费用。
+
+- [售价 39 美元，运费涨到多少会亏？](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/#exercise-1) 其他变动成本为 26.62 美元，运费上限为 39 − 26.62 = 12.38 美元。运费 8 美元时，每单贡献 4.38 美元。超过上限，单笔贡献为负。
+
 ## 这是什么
 
 从目标市场、真实需求、选品、供应商、收款、物流，到 AI 内容、第一笔订单与长期利润的免费开源教程。
