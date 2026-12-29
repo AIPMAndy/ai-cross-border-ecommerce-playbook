@@ -26,7 +26,7 @@ class TestPublication(unittest.TestCase):
                 doc = json.loads(fragment)
                 self.assertEqual(doc["@context"], "https://schema.org")
                 self.assertEqual(doc["url"], url)
-                self.assertEqual(doc["author"]["name"], "AI 酋长 Andy")
+                self.assertEqual(doc["author"]["name"], "AI酋长Andy")
                 self.assertEqual(doc["publisher"]["url"], "https://www.a6no1.cn/")
         self.assertIn("research/source-register.csv", (ROOT / "sources.html").read_text("utf-8"))
         self.assertIn('href="sources.html"', (ROOT / "index.html").read_text("utf-8"))

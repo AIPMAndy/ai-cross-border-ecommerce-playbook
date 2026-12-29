@@ -16,9 +16,9 @@
 
 ## 主要页面
 
-- [AI 跨境电商赚钱实战手册 · AI 酋长 Andy](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/)
-- [离线版 · AI 跨境电商赚钱实战手册 · AI 酋长 Andy](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/offline.html)
-- [跨境电商官方资料与案例来源复核 | AI 酋长 Andy](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/sources.html)
+- [AI 跨境电商赚钱实战手册 · AI酋长Andy](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/)
+- [离线版 · AI 跨境电商赚钱实战手册 · AI酋长Andy](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/offline.html)
+- [跨境电商官方资料与案例来源复核 | AI酋长Andy](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/sources.html)
 
 ## 内容目录
 
